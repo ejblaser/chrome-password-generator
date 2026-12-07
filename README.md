@@ -1,16 +1,76 @@
-# Password Generator for Chrome
-Version 1.1.0
 
-## Install
-1. Extract the ZIP to a permanent folder.
-2. Open Chrome and enter chrome://extensions in the address bar.
-3. Turn on Developer mode.
-4. Click Load unpacked and select the extracted random-password-generator folder (the one containing manifest.json).
-5. Click the Extensions puzzle icon and pin Password Generator.
+# Chrome Password Generator
 
-## Use
-Choose 8 to 20 characters, toggle symbols, and copy any of three options. Generate new passwords for another three. Defaults: 16 characters, symbols on. Your length and symbols preferences are remembered.
+A lightweight, customizable random password generator extension for Google Chrome, developed by Blaser Consulting.
 
-Passwords are generated locally using Web Crypto, with uppercase letters, lowercase letters and digits in every result. Symbols are included when selected. No passwords are stored or transmitted. Clipboard access is used only when you click Copy. Storage is used only for generator preferences.
+Quickly generate random passwords directly from your browser without navigating to an external password generation website.
 
-This is an unpacked Manifest V3 extension, not a Chrome Web Store publication.
+## Features
+
+- Generate three random passwords at a time.
+- Customize password length from 8 to 20 characters.
+- Include or exclude special characters.
+- Simple, intuitive user interface.
+- Lightweight browser extension.
+- No account or registration required.
+
+## Installation
+
+### Manual Installation
+
+1. Download this repository by clicking **Code > Download ZIP**.
+2. Extract the downloaded ZIP file.
+3. Open Google Chrome.
+4. Navigate to `chrome://extensions/`.
+5. Enable **Developer mode** in the upper-right corner.
+6. Click **Load unpacked**.
+7. Select the extracted folder containing `manifest.json`.
+8. Pin the extension to your Chrome toolbar for easy access.
+
+## How to Use
+
+1. Click the Chrome Password Generator icon in your browser toolbar.
+2. Select your desired password length.
+3. Choose whether to include special characters.
+4. Generate three random password options.
+5. Select your preferred password.
+
+## Recommended Password Practices
+
+- Use a unique password for every account.
+- Choose longer passwords whenever possible.
+- Avoid using personal information in passwords.
+- Enable multifactor authentication when available.
+- Store passwords in a reputable password manager.
+
+## Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+- Chrome Extension APIs
+
+## Contributing
+
+Contributions, suggestions, and feature requests are welcome.
+
+If you discover a bug or have an idea for improvement, please open an issue in this repository.
+
+## Developer
+
+**Eric Blaser**  
+Blaser Consulting  
+Auburn, Washington, USA
+
+Blaser Consulting provides technology consulting, website development, hosting, AI consulting, and custom software solutions for businesses.
+
+- Website: [blaserconsulting.com](https://blaserconsulting.com/)
+- GitHub: [@ejblaser](https://github.com/ejblaser)
+
+## Disclaimer
+
+This software is provided as-is, without warranties or guarantees. Users are responsible for managing and protecting their passwords.
+
+## Copyright
+
+Copyright © 2026 Eric Blaser / Blaser Consulting.
