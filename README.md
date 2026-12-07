@@ -79,3 +79,11 @@ Copyright © 2026 Eric Blaser / Blaser Consulting.
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+
+## Privacy and Security
+
+Passwords are generated locally using the Web Crypto API. Generated passwords are not transmitted to external servers or saved in persistent extension storage.
+
+For more information, see our [Privacy Policy](PRIVACY.md).
+
