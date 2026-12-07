@@ -1,7 +1,16 @@
 
 # Chrome Password Generator
 
-[![Automated Tests](https://github.com/ejblaser/chrome-password-generator/actions/workflows/tests.yml/badge.svg)](https://github.com/ejblaser/chrome-password-generator/actions/workflows/tests.yml)
+
+[![Release](https://img.shields.io/github/v/release/ejblaser/chrome-password-generator)](https://github.com/ejblaser/chrome-password-generator/releases/latest)
+[![License](https://img.shields.io/github/license/ejblaser/chrome-password-generator)](LICENSE)
+[![Automated Tests](https://github.com/ejblaser/chrome-password-generator/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ejblaser/chrome-password-generator/actions/workflows/tests.yml)
+![Manifest](https://img.shields.io/badge/Manifest-V3-blue)
+![Platform](https://img.shields.io/badge/Platform-Google%20Chrome-4285F4)
+![Price](https://img.shields.io/badge/Price-Free-brightgreen)
+[![Privacy](https://img.shields.io/badge/Privacy-Local%20Generation-brightgreen)](PRIVACY.md)
+![Dependencies](https://img.shields.io/badge/Dependencies-None-brightgreen)
+
 
 A lightweight, customizable random password generator extension for Google Chrome, developed by Blaser Consulting.
 
