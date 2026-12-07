@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Password Generator</title>
+<link rel="stylesheet" href="popup.css">
+<script src="generator.js" defer></script><script src="popup.js" defer></script>
+</head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true">✦</span><div><h1>Password Generator</h1><p>Fresh passwords. On your device.</p></div></div><span class="version">v1.1</span></header>
+<main>
+<section class="settings" aria-label="Password settings">
+<div class="length-row"><label for="length">Password length</label><output id="length-value" for="length">16</output></div>
+<input type="range" id="length" min="8" max="20" value="16" step="1">
+<div class="range-labels"><span>8 characters</span><span>20 characters</span></div>
+<label class="toggle-row"><span><strong>Include symbols</strong><small>! @ # $ % &amp; *</small></span><input type="checkbox" id="symbols" checked><span class="switch" aria-hidden="true"></span></label>
+</section>
+<div class="results-heading"><h2>BASED ON YOUR SETTINGS</h2><span>3 options</span></div>
+<div id="results" aria-label="Generated passwords"></div>
+<button id="generate" class="primary" type="button">↻ &nbsp; Generate new passwords</button>
+<p id="status" role="status" aria-live="polite">Choose any password to copy.</p>
+</main>
+<footer><span aria-hidden="true">●</span> Generated locally. Passwords are never stored.</footer>
+</body>
+</html>
