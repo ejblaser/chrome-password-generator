@@ -1,6 +1,8 @@
 
 # Chrome Password Generator
 
+[![Automated Tests](https://github.com/ejblaser/chrome-password-generator/actions/workflows/tests.yml/badge.svg)](https://github.com/ejblaser/chrome-password-generator/actions/workflows/tests.yml)
+
 A lightweight, customizable random password generator extension for Google Chrome, developed by Blaser Consulting.
 
 Quickly generate random passwords directly from your browser without navigating to an external password generation website.
