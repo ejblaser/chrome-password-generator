@@ -74,3 +74,8 @@ This software is provided as-is, without warranties or guarantees. Users are res
 ## Copyright
 
 Copyright © 2026 Eric Blaser / Blaser Consulting.
+
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
