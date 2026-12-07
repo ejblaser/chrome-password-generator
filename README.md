@@ -14,6 +14,22 @@ Quickly generate random passwords directly from your browser without navigating 
 - Lightweight browser extension.
 - No account or registration required.
 
+
+## Screenshots
+
+### Password Generator
+
+![Chrome Password Generator](screenshots/password-generator.png)
+
+### Passwords Without Special Characters
+
+![Password Generator Without Symbols](screenshots/password-without-symbols.png)
+
+### Copy to Clipboard
+
+![Password Copied Confirmation](screenshots/password-copied.png)
+
+
 ## Installation
 
 ### Manual Installation
