@@ -103,6 +103,11 @@ Passwords are generated locally using the Web Crypto API. Generated passwords ar
 
 For more information, see our [Privacy Policy](PRIVACY.md).
 
-
 To report a security vulnerability, please review our [Security Policy](SECURITY.md).
+
+
+
+## Changelog
+
+For a complete history of features, improvements, bug fixes, and security updates, see the [Changelog](CHANGELOG.md).
 
