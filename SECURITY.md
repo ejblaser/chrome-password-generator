@@ -21,25 +21,36 @@ Chrome Password Generator is designed with security and privacy in mind.
 - Minimal browser permissions.
 - No external password generation services.
 
+
 ## Reporting a Vulnerability
 
-If you discover a potential security vulnerability, please report it privately rather than creating a public GitHub issue.
+If you discover a potential security vulnerability,
+please report it privately rather than creating a
+public GitHub issue.
 
-Contact:
+### Preferred Reporting Method
+
+Submit a private vulnerability report through GitHub:
+
+[Report a Vulnerability](https://github.com/ejblaser/chrome-password-generator/security/advisories/new)
+
+### Alternative Reporting Method
 
 Eric Blaser
 Blaser Consulting
 Email: eblaser@blaserconsulting.com
 
-Please include:
+### Information to Include
 
-- A description of the security concern.
-- The affected extension version.
-- Your Chrome version and operating system.
-- Relevant technical details needed to investigate the issue.
-- The potential security impact.
+- Description of the security concern.
+- Affected extension version.
+- Chrome version and operating system.
+- Relevant technical details.
+- Potential security impact.
 
-Do not include actual passwords, authentication credentials, or other sensitive personal information.
+Do not include actual passwords, authentication
+credentials, or sensitive personal information.
+
 
 ## Responsible Disclosure
 
